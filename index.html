@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bolivian Green Kitchen</title>
+
+  <!-- Bootstrap -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <!-- Iconos de Bootstrap -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+  <!-- Fuente moderna -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+  <!-- CSS personalizado -->
+  <link rel="stylesheet" href="pagina.css">
+</head>
+<body>
+  <!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark shadow-sm sticky-top" style="background-color: #2e8b57;">
+
+    <div class="container">
+      <a class="navbar-brand fw-bold fs-4" href="#">
+        <i class="bi bi-leaf"></i> Bolivian Green Kitchen
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-center" id="menu">
+        <ul class="navbar-nav me-auto">
+          <li class="nav-item"><a class="nav-link text-white" href="Inicio.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link text-white" href="menu.html">Menú</a></li>
+          <li class="nav-item"><a class="nav-link text-white" href="nosotros.html">Nosotros</a></li>
+   <li class="nav-item">
+  <a href="https://www.google.com/maps?q=C.+Sagárnaga+315%2F326%2C+La+Paz%2C+Bolivia" 
+     class="btn btn-light text-success fw-bold ms-2"
+     target="_blank">
+    Ubicación
+  </a>
+</li> 
+
+        </ul>
+
+        <form class="d-flex" role="search">
+          <input class="form-control me-2" type="search" placeholder="Buscar...">
+          <button class="btn btn-outline-light" type="submit">Buscar</button>
+        </form>
+        <button id="contadorGlobal" class="btn btn-warning fw-bold mt-3">
+  Cargando visitas...
+</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- CAROUSEL -->
+  <div id="mainSlide" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="img/re1.jpg" class="d-block w-100" alt="1">
+        <div class="carousel-caption d-none d-md-block">
+          <h2 class="fw-bold animate__animated animate__fadeInDown">Comida Saludable de Bolivia</h2>
+          <p class="animate__animated animate__fadeInUp">Platos vegetarianos y veganos con ingredientes locales frescos</p>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <img src="img/re2.jpg" class="d-block w-100" alt="2">
+      </div>
+      <div class="carousel-item">
+        <img src="img/re3.jpg" class="d-block w-100" alt="3">
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#mainSlide" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon"></span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#mainSlide" data-bs-slide="next">
+      <span class="carousel-control-next-icon"></span>
+    </button>
+  </div>
+
+  <!--aside con adordion-->
+  <div class="container-fluid my-4">
+    <div class="row">
+     
+      <aside class="col-lg-3 mb-3">
+        <div class="accordion shadow-sm" id="accordionAside">
+          
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="especiales">
+              <button class="accordion-button bg-success text-white fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#collapseEspeciales">
+                Especiales del Día
+              </button>
+            </h2>
+            <div id="collapseEspeciales" class="accordion-collapse collapse show" data-bs-parent="#accordionAside">
+              <div class="accordion-body">
+                <ul class="list-group">
+                  <li class="list-group-item">Inka Bowl (quinoa, vegetales locales) – vegetariano/vegano</li>
+                  <li class="list-group-item">Ceviche de palmito – vegano</li>
+                  <li class="list-group-item">Hamburguesa de lenteja y piña – vegetariano</li>
+                  <li class="list-group-item">Wrap de vegetales con hummus</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- HORARIOS -->
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="horarios">
+              <button class="accordion-button collapsed bg-success text-white fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#collapseHorarios">
+                Horarios
+              </button>
+            </h2>
+            <div id="collapseHorarios" class="accordion-collapse collapse" data-bs-parent="#accordionAside">
+              <div class="accordion-body">
+                Lunes a Domingo <br> <strong>07:00 – 22:00</strong>
+              </div>
+            </div>
+          </div>
+
+          <!-- CONTACTO -->
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="contacto">
+              <button class="accordion-button bg-success text-white fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#collapseContacto">
+                Contacto
+              </button>
+            </h2>
+            <div id="collapseContacto" class="accordion-collapse collapse show" data-bs-parent="#accordionAside">
+              <div class="accordion-body">
+                <ul class="list-group list-group-flush">
+                  <li class="list-group-item"><i class="bi bi-telephone"></i> +591 705 17717</li>
+                  <li class="list-group-item"><i class="bi bi-envelope"></i> contacto@greenkitchen.bo</li>
+                  <li class="list-group-item"><i class="bi bi-geo-alt"></i> C. Sagárnaga 315/326, La Paz, Bolivia</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- CIUDADES -->
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="ciudades">
+              <button class="accordion-button collapsed bg-success text-white fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#collapseCiudades">
+                Ciudades
+              </button>
+            </h2>
+            <div id="collapseCiudades" class="accordion-collapse collapse">
+              <div class="accordion-body">
+                <ul class="list-group list-group-flush">
+                  <li class="list-group-item">La Paz</li>
+                  <li class="list-group-item">Cochabamba</li>
+                  <li class="list-group-item">Santa Cruz</li>
+                  <li class="list-group-item">Sucre</li>
+                  <li class="list-group-item">Oruro</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- PROMOCIONES -->
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="promociones">
+              <button class="accordion-button collapsed bg-success text-white fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#collapsePromociones">
+                Promociones
+              </button>
+            </h2>
+            <div id="collapsePromociones" class="accordion-collapse collapse">
+              <div class="accordion-body">
+                <ul class="list-group list-group-flush">
+                  <li class="list-group-item">Ensalada Andina + Jugo Verde: Bs 35</li>
+                  <li class="list-group-item">2 Inka Bowls al precio de 1</li>
+                  <li class="list-group-item">Delivery gratis en La Paz</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- TOP DE COMIDAS -->
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="topComidas">
+              <button class="accordion-button collapsed bg-success text-white fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTopComidas">
+                Top de Comidas
+              </button>
+            </h2>
+            <div id="collapseTopComidas" class="accordion-collapse collapse">
+              <div class="accordion-body">
+                <ul class="list-group list-group-flush">
+                  <li class="list-group-item">Inka Bowl</li>
+                  <li class="list-group-item">Ceviche de Palmito</li>
+                  <li class="list-group-item">Hamburguesa de Lenteja y Piña</li>
+                  <li class="list-group-item">Wrap de Vegetales</li>
+                  <li class="list-group-item">Batido Verde</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </aside>
+
+      <!-- MAIN -->
+      <main class="col-lg-9">
+        <h2 class="text-danger fw-bold mb-4 text-center">Nuestro Menú</h2>
+        <p class="text-center text-muted mb-4">Descubre los sabores naturales y frescos de Bolivia, preparados con ingredientes locales, orgánicos y mucho amor.</p>
+          
+        <div class="row g-4">
+          
+          <div class="col-md-4">
+            <div class="card shadow-sm border-0 h-100 hover-card">
+              
+                <img src="img/re4.jpg" class="card-img-top rounded-top" alt="Inka Bowl">
+              <div class="card-body text-center">
+                <h5 class="card-title text-danger fw-bold">Inka Bowl</h5>
+                <p class="card-text">Bowl de quinoa roja, vegetales andinos, aderezo de hierbas y semillas locales. (Vegano)</p>
+              </div>
+            </div>
+          </div>
+          
+          <div class="col-md-4">
+            <div class="card shadow-sm border-0 h-100 hover-card">
+              <img src="img/re5.jpg" class="card-img-top rounded-top" alt="Ceviche de Palmito">
+              <div class="card-body text-center">
+                <h5 class="card-title text-danger fw-bold">Ceviche de Palmito</h5>
+                <p class="card-text">Ceviche vegetariano de palmito, camote, maíz tostado y cilantro. (Vegano)</p>
+              </div>
+            </div>
+          </div>
+           
+
+          <div class="col-md-4">
+            <div class="card shadow-sm border-0 h-100 hover-card">
+              <img src="img/re6.jpg" class="card-img-top rounded-top" alt="Hamburguesa de lenteja y piña">
+              <div class="card-body text-center">
+                <h5 class="card-title text-danger fw-bold">wrap de vegetales</h5>
+                <p class="card-text"> vegetariana de lentejas, piña asada y mani.</p>
+              </div>
+            </div>
+          </div>
+      
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+        <!-- Imagen/logo -->
+        <img src="img/re1.jpg" alt="Logo Bolivian Green Kitchen" class="footer-logo">
+      
+        <img src="img/re2.jpg" alt="Logo Bolivian Green Kitchen" class="footer-logo">
+        <img src="img/re3.jpg" alt="Logo Bolivian Green Kitchen" class="footer-logo">
+
+        <p>© 2025 Bolivian Green Kitchen — Todos los derechos reservados</p>
+        <p class="footer-message">¡Disfruta comida saludable todos los días!</p>
+        
+         <div class="social-icons">
+    <a href="https://www.facebook.com/" class="text-white me-3"><i class="bi bi-facebook"></i></a>
+    <a href="https://www.instagram.com/" class="text-white me-3"><i class="bi bi-instagram"></i></a>
+    <a href="https://web.whatsapp.com/" class="text-white"><i class="bi bi-whatsapp"></i></a>
+    </footer>
+         
+
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+   <script>
+  // URL de la API de CountAPI
+  const url = "https://api.countapi.xyz/hit/greenkitchen/visitas";
+
+  // Hacemos la petición a la API
+  fetch(url)
+    .then(res => res.json())
+    .then(data => {
+      document.getElementById("contadorGlobal").innerText =
+        "Visitas a esta página: " + data.value;
+    })
+    .catch(err => {
+      console.error("Error al obtener el contador:", err);
+      document.getElementById("contadorGlobal").innerText =
+        "No se pudo cargar el contador";
+    });
+</script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+
+</body>
+</html>

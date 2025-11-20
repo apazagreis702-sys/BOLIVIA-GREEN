@@ -1,0 +1,78 @@
+* {
+  box‑sizing: border-box; /* Hace que el padding y border no aumenten el tamaño total del elemento */
+  font‑family: 'Poppins', sans‑serif; /* Aplica una fuente moderna y legible a toda la página */
+}
+
+.carousel img {
+  height: 500px;    
+  width: 100%;         
+  object-fit: cover;   
+}
+
+nav {
+ 
+  background: #BCF8F8;
+}
+.accordion-button.green-custom {
+  background-color: #2e8b57;
+  color: #fff;
+  font-weight: bold;
+  transition: all 0.4s ease; /* transición suave para color y sombra */
+}
+
+
+.accordion-button:not(.collapsed)::after {
+  transform: rotate(180deg); 
+}
+main img {
+  border-radius: 50%;
+    border: 5px solid #2e8b57; 
+
+}
+
+        footer {
+            background: linear-gradient(90deg, #4CAF50, #81C784);
+            color: white;
+            text-align: center;
+            padding: 2rem 1rem;
+            position: relative;
+        }
+
+        footer p {
+            font-weight: bold;
+            font-size: 1.2rem;
+            margin: 0.5rem 0;
+            animation: fadeIn 1s ease-in-out;
+        }
+
+      
+
+        /* Mensaje adicional */
+        .footer-message {
+            font-size: 1rem;
+            font-style: italic;
+            color: #FFF8DC; /* color crema */
+            animation: bounce 2s infinite;
+        }
+
+        
+        /* Hover de brillo en el texto principal */
+        footer p:hover {
+            color: #FFEB3B;
+            text-shadow: 0 0 15px #FFEB3B;
+            transition: all 0.4s ease;
+        }
+
+        /* Imagen en el footer */
+        .footer-logo {
+            width: 500px;  /* tamaño de la imagen */
+            margin: 3rem 0;
+            border-radius: 50%; /* opcional, para que sea circular */
+            animation: float 3s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-8px); }
+       
+}
